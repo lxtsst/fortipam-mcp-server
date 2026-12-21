@@ -29,7 +29,7 @@ other unlawful or harmful activity.
 
 ## Software license and warranty
 
-The source code is licensed under the [MIT License](LICENSE). The software is
+The source code is licensed under the [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The software is
 provided without warranty. To the maximum extent permitted by law, the authors
 and contributors are not liable for losses arising from deployment, use,
 misconfiguration, unavailable services, device changes, or reliance on

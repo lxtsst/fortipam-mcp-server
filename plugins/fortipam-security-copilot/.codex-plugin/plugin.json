@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/lxtsst/fortipam-mcp-server",
   "repository": "https://github.com/lxtsst/fortipam-mcp-server",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["fortipam", "fortinet", "pam", "security", "mcp"],
   "skills": "./skills/",
   "interface": {

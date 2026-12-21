@@ -94,6 +94,6 @@ HA、批量导入、Terraform、外部身份／MFA，以及依赖原生客户端
 ## 贡献与许可
 
 请参阅 [贡献说明](CONTRIBUTING.md) 和 [安全报告](SECURITY.md)。
-源码采用 [MIT License](LICENSE)，不因此授予第三方 API 归档或厂商文档的再分发权利。
+源码采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)，不因此授予第三方 API 归档或厂商文档的再分发权利。
 仓库提供实现、有限元数据、合成测试和脱敏示例，不提供共享凭据或托管 FortiPAM 服务。
 另见[隐私说明](PRIVACY.md)和[使用条件](TERMS.md)。

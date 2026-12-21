@@ -105,7 +105,7 @@ Do not retry an operation with an uncertain outcome before reconciling its state
 ## Contributing and license
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
-The project is licensed under [MIT](LICENSE). The license does not grant rights
+The project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The license does not grant rights
 to third-party API archives or vendor documentation. The repository contains
 implementation, bounded metadata, synthetic tests, and sanitized examples;
 it does not include shared credentials or a hosted FortiPAM service.

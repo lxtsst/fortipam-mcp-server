@@ -52,6 +52,6 @@ Do not report sensitive data in a public GitHub issue. Security reports must
 follow [SECURITY.md](SECURITY.md). For other privacy questions, use the support
 channel listed in the public repository.
 
-This policy applies to this open-source project. A third party that deploys or
+This policy applies to this project. A third party that deploys or
 modifies the software may have its own privacy practices and must disclose them
 to its users.
